@@ -1,5 +1,7 @@
 # Xiaomi 13 (fuxi) Mainline Linux Guide
 
+English | [简体中文](README.zh-CN.md)
+
 A practical, reproducible guide for running **mainline Linux (7.4.0-rc3) + Ubuntu 24.04** on the Xiaomi 13 (`fuxi`, SM8550), alongside LineageOS 24 in a dual-boot setup.
 
 This repository documents a **working configuration** achieved on real hardware: mainline Linux boots, WiFi connects, storage is expanded to the full partition, time/DNS auto-sync, battery/charging state is readable, and SSH works over USB.
