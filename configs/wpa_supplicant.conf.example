@@ -1,0 +1,12 @@
+# Example /etc/wpa_supplicant/wpa_supplicant.conf
+# Replace SSID/PSK with your own network. Use `wpa_passphrase` to generate
+# a pre-shared key hash if you prefer not to store the plaintext password.
+ctrl_interface=/run/wpa_supplicant
+update_config=1
+country=CN
+
+network={
+    ssid="YOUR_WIFI_SSID"
+    psk="YOUR_WIFI_PASSWORD"
+    key_mgmt=WPA-PSK
+}

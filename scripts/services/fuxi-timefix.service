@@ -1,0 +1,11 @@
+[Unit]
+Description=fuxi time and DNS fix (no RTC)
+After=network.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/fuxi-timefix.sh
+
+[Install]
+WantedBy=multi-user.target

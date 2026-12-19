@@ -1,0 +1,21 @@
+# Proprietary firmware / blobs (extract from your own device)
+*.mbn
+*.mdt
+*.bin
+*.zst
+*.fw
+*.tlv
+firmware/*
+
+# Built images
+*.img
+*.simg
+
+# Local secrets / credentials
+*.key
+wpa_supplicant.conf
+!wpa_supplicant.conf.example
+
+# Editor / OS
+*.swp
+.DS_Store

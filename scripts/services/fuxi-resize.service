@@ -1,0 +1,11 @@
+[Unit]
+Description=fuxi expand rootfs to full partition
+After=local-fs.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/fuxi-resize.sh
+
+[Install]
+WantedBy=multi-user.target

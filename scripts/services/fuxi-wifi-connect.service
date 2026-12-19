@@ -1,0 +1,12 @@
+[Unit]
+Description=fuxi connect WiFi and configure network
+After=network-online.target fuxi-firmware-devices.service
+Wants=fuxi-firmware-devices.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/fuxi-wifi-up.sh
+
+[Install]
+WantedBy=multi-user.target
